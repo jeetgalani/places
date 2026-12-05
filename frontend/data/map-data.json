@@ -20,9 +20,9 @@
         "https://www.instagram.com/p/DNQ0Gzyveri/"
       ],
       "distance_mi": 0.29,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -39,9 +39,9 @@
         "https://www.instagram.com/reel/Dd3_2TbRyKi/"
       ],
       "distance_mi": 0.4,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -58,10 +58,10 @@
         "https://www.instagram.com/p/DR26wTwAHx_/"
       ],
       "distance_mi": 0.64,
-      "eligibility_tier": "High-likelihood maybe",
+      "eligibility_tier": "Verified",
       "eligibility_program": "Bilt",
-      "eligibility_note": "On Nextcard Bilt Mobile Checkout list (207 restaurants, Oct 7 2026) at 10 Lincoln Center Plaza. Strongest maybe.",
-      "eligibility_source": "https://www.nextcard.com/tools/bilt-cash-dining-map"
+      "eligibility_note": "Listed in Bilt Neighborhood Dining as \u201cTATIANA, By Kwame Onwuachi\u201d at 10 Lincoln Center Plaza, New York, NY 10023, 1x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "The Polo Bar",
@@ -77,9 +77,9 @@
         "https://www.instagram.com/p/DR26wTwAHx_/"
       ],
       "distance_mi": 0.7,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -96,9 +96,9 @@
         "https://www.instagram.com/reel/DFjBBBaBMJh/"
       ],
       "distance_mi": 0.72,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -115,9 +115,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": 0.78,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -135,9 +135,9 @@
         "https://www.instagram.com/reel/DVHq1BXkWRP/"
       ],
       "distance_mi": 0.81,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -154,9 +154,9 @@
         "https://www.instagram.com/reel/DD7XfP5yt7d/"
       ],
       "distance_mi": 0.88,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -173,9 +173,9 @@
         "https://www.instagram.com/p/DR26wTwAHx_/"
       ],
       "distance_mi": 1.02,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -193,9 +193,9 @@
       ],
       "distance_mi": 1.03,
       "eligibility_tier": "Verified",
-      "eligibility_program": "Bilt \u2014 experience only",
-      "eligibility_note": "Bilt Neighborhood Dining Experience, Nov 1 2026. Everyday listing unverified.",
-      "eligibility_source": "https://monkeymiles.boardingarea.com/bilt-rewards-rent-day/?replytocom=233314"
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining as \u201cHutong New York\u201d at 731 Lexington Ave, New York, NY 10022, 3x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Little Dipper",
@@ -211,9 +211,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": 1.13,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -230,9 +230,9 @@
         "https://www.instagram.com/reel/DDVwvU1sGoF/"
       ],
       "distance_mi": 1.2,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -249,9 +249,9 @@
         "https://www.instagram.com/reel/DDVwvU1sGoF/"
       ],
       "distance_mi": 1.22,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -268,9 +268,9 @@
         "https://www.instagram.com/p/DR4UwaBDBaS/"
       ],
       "distance_mi": 1.29,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -287,9 +287,9 @@
         "https://www.instagram.com/p/DR4UwaBDBaS/"
       ],
       "distance_mi": 1.29,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -307,10 +307,10 @@
         "https://www.instagram.com/reel/DHjDIm4uSIE/"
       ],
       "distance_mi": 1.37,
-      "eligibility_tier": "No evidence",
-      "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
-      "eligibility_source": ""
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining as \u201cOphelia\u201d at 3 Mitchell Pl, New York, NY 10017, 3x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Kailash Parbat",
@@ -326,9 +326,9 @@
         "https://www.instagram.com/reel/DDVwvU1sGoF/"
       ],
       "distance_mi": 1.55,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -345,9 +345,9 @@
         "https://www.instagram.com/reel/DVHq1BXkWRP/"
       ],
       "distance_mi": 1.6,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -364,9 +364,9 @@
         "https://www.instagram.com/reel/DJmsX-8OmNm/"
       ],
       "distance_mi": 1.61,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -383,9 +383,9 @@
         "https://www.instagram.com/reel/DP9mhaxEWsX/"
       ],
       "distance_mi": 1.66,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -402,9 +402,9 @@
         "https://www.instagram.com/reel/DDVwvU1sGoF/"
       ],
       "distance_mi": 1.67,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -421,9 +421,9 @@
         "https://www.instagram.com/reel/DVHq1BXkWRP/"
       ],
       "distance_mi": 1.77,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -440,9 +440,9 @@
         "https://www.instagram.com/reel/DFwHlIetB0I/"
       ],
       "distance_mi": 1.79,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -459,9 +459,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": 1.85,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -480,10 +480,10 @@
         "https://www.instagram.com/reel/DWAI2mjDvdQ/"
       ],
       "distance_mi": 1.9,
-      "eligibility_tier": "No evidence",
-      "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
-      "eligibility_source": ""
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining at 16 E 16th St, New York, NY 10003, 1x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Gansevoort Rooftop",
@@ -499,9 +499,9 @@
         "https://www.instagram.com/reel/DHjDIm4uSIE/"
       ],
       "distance_mi": 1.93,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -518,10 +518,10 @@
         "https://www.instagram.com/p/DMq5UQdS_OH/"
       ],
       "distance_mi": 1.96,
-      "eligibility_tier": "No evidence",
-      "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
-      "eligibility_source": ""
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining at 126 W 13th St, New York, NY 10011, 3x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "St. Jardim",
@@ -537,9 +537,9 @@
         "https://www.instagram.com/p/DUaqLfpFR4t/"
       ],
       "distance_mi": 1.98,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -556,9 +556,9 @@
         "https://www.instagram.com/reel/DAoSQdNP3x5/"
       ],
       "distance_mi": 1.99,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -575,9 +575,9 @@
         "https://www.instagram.com/p/DR26wTwAHx_/"
       ],
       "distance_mi": 2.06,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -594,9 +594,9 @@
         "https://www.instagram.com/p/DUaqLfpFR4t/"
       ],
       "distance_mi": 2.08,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -613,10 +613,10 @@
         "https://www.instagram.com/reel/DQSchl-gaBX/"
       ],
       "distance_mi": 2.18,
-      "eligibility_tier": "No evidence",
-      "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
-      "eligibility_source": ""
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining at 230 E 14th St, New York, NY 10003, 3x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Fonty's Deli",
@@ -632,9 +632,9 @@
         "https://www.instagram.com/reel/DQp9CdiDCSU/"
       ],
       "distance_mi": 2.2,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -652,9 +652,9 @@
         "https://www.instagram.com/reel/DVHq1BXkWRP/"
       ],
       "distance_mi": 2.25,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -671,9 +671,9 @@
         "https://www.instagram.com/reel/DdzgQuoh1Ma/"
       ],
       "distance_mi": 2.26,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -690,9 +690,9 @@
         "https://www.instagram.com/reel/DEGLPaXSs37/"
       ],
       "distance_mi": 2.32,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -709,9 +709,9 @@
         "https://www.instagram.com/reel/DJoyWZ5OXvr/"
       ],
       "distance_mi": 2.35,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -728,9 +728,9 @@
         "https://www.instagram.com/reel/DEdVv_CSd0-/"
       ],
       "distance_mi": 2.36,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -747,9 +747,9 @@
         "https://www.instagram.com/reel/DPuTBRxEfI_/"
       ],
       "distance_mi": 2.43,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -766,9 +766,9 @@
         "https://www.instagram.com/p/DSgEdY-EYLw/"
       ],
       "distance_mi": 2.46,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -785,9 +785,9 @@
         "https://www.instagram.com/p/DfnWbtFo8BT/"
       ],
       "distance_mi": 2.5,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -804,9 +804,9 @@
         "https://www.instagram.com/p/DR4UwaBDBaS/"
       ],
       "distance_mi": 2.55,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -823,9 +823,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": 2.57,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -842,9 +842,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": 2.57,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -861,9 +861,9 @@
         "https://www.instagram.com/p/DSgEdY-EYLw/"
       ],
       "distance_mi": 2.57,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -880,9 +880,9 @@
         "https://www.instagram.com/reel/DSvjJMpEnpz/"
       ],
       "distance_mi": 2.57,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -901,8 +901,8 @@
       "distance_mi": 2.59,
       "eligibility_tier": "Verified",
       "eligibility_program": "Bilt",
-      "eligibility_note": "Bilt Dining NYC launch list (Upgraded Points). Re-confirm in app.",
-      "eligibility_source": "https://upgradedpoints.com/news/bilt-dining-wallet/"
+      "eligibility_note": "Listed in Bilt Neighborhood Dining at 181 Thompson St, New York, NY 10012, 1x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Bar Moga",
@@ -918,9 +918,9 @@
         "https://www.instagram.com/reel/DF3XYHFP8pe/"
       ],
       "distance_mi": 2.61,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -937,9 +937,9 @@
         "https://www.instagram.com/p/DUaqLfpFR4t/"
       ],
       "distance_mi": 2.62,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -956,9 +956,9 @@
         "https://www.instagram.com/reel/DVuL5-PDyZ5/"
       ],
       "distance_mi": 2.66,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -975,10 +975,10 @@
         "https://www.instagram.com/p/DR26wTwAHx_/"
       ],
       "distance_mi": 2.67,
-      "eligibility_tier": "No evidence",
-      "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
-      "eligibility_source": ""
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining at 475 W Broadway, New York, NY 10016, 1x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Torrisi",
@@ -995,10 +995,10 @@
         "https://www.instagram.com/p/DR26wTwAHx_/"
       ],
       "distance_mi": 2.79,
-      "eligibility_tier": "High-likelihood maybe",
-      "eligibility_program": "Bilt (via group)",
-      "eligibility_note": "Sister restaurant to verified Carbone, both Major Food Group. Group signal only \u2014 weakest maybe.",
-      "eligibility_source": "https://hauteliving.com/2026/07/the-italian-restaurants-defining-new-york-city-dining/792623/"
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining at 275 Mulberry St, New York, NY 10012, 1x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Book Club Bar",
@@ -1014,9 +1014,9 @@
         "https://www.instagram.com/p/DSgEdY-EYLw/"
       ],
       "distance_mi": 2.86,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1033,9 +1033,9 @@
         "https://www.instagram.com/p/DWERq-ekayN/"
       ],
       "distance_mi": 2.89,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1052,10 +1052,10 @@
         "https://www.instagram.com/reel/DTjFTRJD4Mo/"
       ],
       "distance_mi": 2.91,
-      "eligibility_tier": "No evidence",
-      "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
-      "eligibility_source": ""
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining at 190 Orchard St, New York City, NY 10002, 3x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "82 Stanton",
@@ -1071,9 +1071,9 @@
         "https://www.instagram.com/reel/DSvjJMpEnpz/"
       ],
       "distance_mi": 2.94,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1090,10 +1090,10 @@
         "https://www.instagram.com/reel/DVeqodWD25Y/"
       ],
       "distance_mi": 2.94,
-      "eligibility_tier": "No evidence",
-      "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
-      "eligibility_source": ""
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining at 176 Ludlow St, New York, NY 10002, 3x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Maison Nur",
@@ -1110,10 +1110,10 @@
         "https://www.instagram.com/p/DSagieTkRz9/"
       ],
       "distance_mi": 2.95,
-      "eligibility_tier": "No evidence",
-      "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
-      "eligibility_source": ""
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining at 217 Bowery, New York City, NY 10002, 1x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Mojo East",
@@ -1129,9 +1129,9 @@
         "https://www.instagram.com/reel/DLQWv6mv1bX/"
       ],
       "distance_mi": 2.95,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1148,9 +1148,9 @@
         "https://www.instagram.com/reel/DJmsX-8OmNm/"
       ],
       "distance_mi": 2.95,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1167,9 +1167,9 @@
         "https://www.instagram.com/reel/DHo4AD6xMZn/"
       ],
       "distance_mi": 2.96,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1186,10 +1186,10 @@
         "https://www.instagram.com/reel/DVuL5-PDyZ5/"
       ],
       "distance_mi": 2.96,
-      "eligibility_tier": "No evidence",
-      "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
-      "eligibility_source": ""
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining at 188 Suffolk St, New York, NY 10002, 3x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Lombardi's",
@@ -1205,9 +1205,9 @@
         "https://www.instagram.com/reel/DDVwvU1sGoF/"
       ],
       "distance_mi": 2.97,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1224,9 +1224,9 @@
         "https://www.instagram.com/p/DSgEdY-EYLw/"
       ],
       "distance_mi": 3.01,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1243,10 +1243,10 @@
         "https://www.instagram.com/reel/DCMgc6TRemM/"
       ],
       "distance_mi": 3.02,
-      "eligibility_tier": "High-likelihood maybe",
+      "eligibility_tier": "Verified",
       "eligibility_program": "Bilt",
-      "eligibility_note": "Official Bilt Rent Day Jun 2024 Brunch Experience venue + Dec 2023 tasting experience. Everyday earning unconfirmed.",
-      "eligibility_source": "https://www.biltrewards.com/terms/rent-day-jun24"
+      "eligibility_note": "Listed in Bilt Neighborhood Dining at 330 W Broadway, New York, NY 10013, 1x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Tigre",
@@ -1262,9 +1262,9 @@
         "https://www.instagram.com/reel/DVuL5-PDyZ5/"
       ],
       "distance_mi": 3.06,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1281,9 +1281,9 @@
         "https://www.instagram.com/reel/DF3XYHFP8pe/"
       ],
       "distance_mi": 3.06,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1300,9 +1300,9 @@
         "https://www.instagram.com/p/DUaqLfpFR4t/"
       ],
       "distance_mi": 3.07,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1319,9 +1319,9 @@
         "https://www.instagram.com/reel/DF3XYHFP8pe/"
       ],
       "distance_mi": 3.14,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1338,9 +1338,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": 3.14,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1357,9 +1357,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": 3.14,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1376,9 +1376,9 @@
         "https://www.instagram.com/p/DNQ0Gzyveri/"
       ],
       "distance_mi": 3.14,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1395,9 +1395,9 @@
         "https://www.instagram.com/reel/DFwDRpsMm31/"
       ],
       "distance_mi": 3.19,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1414,10 +1414,10 @@
         "https://www.instagram.com/p/DUaqLfpFR4t/"
       ],
       "distance_mi": 3.2,
-      "eligibility_tier": "No evidence",
-      "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
-      "eligibility_source": ""
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining as \u201cThe Ten Bells\u201d at 247 Broome St, New York, NY 10002, 3x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Twins Lounge",
@@ -1433,9 +1433,9 @@
         "https://www.instagram.com/p/DSgEdY-EYLw/"
       ],
       "distance_mi": 3.21,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1452,9 +1452,9 @@
         "https://www.instagram.com/reel/DEfHZzbpLGs/"
       ],
       "distance_mi": 3.25,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1471,9 +1471,9 @@
         "https://www.instagram.com/reel/DVHq1BXkWRP/"
       ],
       "distance_mi": 3.31,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1490,9 +1490,9 @@
         "https://www.instagram.com/reel/DHjDIm4uSIE/"
       ],
       "distance_mi": 3.32,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1509,9 +1509,9 @@
         "https://www.instagram.com/reel/DHjDIm4uSIE/"
       ],
       "distance_mi": 3.35,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1526,9 +1526,9 @@
       "note": "Andrew Carmellini Italian caf\u00e9/restaurant at The William Vale. Coordinates approximate.",
       "ig_urls": [],
       "distance_mi": 3.36,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1545,9 +1545,9 @@
         "https://www.instagram.com/p/DUaqLfpFR4t/"
       ],
       "distance_mi": 3.4,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1564,9 +1564,9 @@
         "https://www.instagram.com/p/DSgEdY-EYLw/"
       ],
       "distance_mi": 3.4,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1583,9 +1583,9 @@
         "https://www.instagram.com/p/DR4UwaBDBaS/"
       ],
       "distance_mi": 3.41,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1602,10 +1602,10 @@
         "https://www.instagram.com/reel/DDVwvU1sGoF/"
       ],
       "distance_mi": 3.46,
-      "eligibility_tier": "No evidence",
-      "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
-      "eligibility_source": ""
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining at 215 E Broadway, New York, NY 10002, 3x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Musaafer",
@@ -1621,9 +1621,9 @@
         "https://www.instagram.com/p/DPuTBRxEfI_/"
       ],
       "distance_mi": 3.47,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1640,9 +1640,9 @@
         "https://www.instagram.com/p/DUaqLfpFR4t/"
       ],
       "distance_mi": 3.47,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1659,9 +1659,9 @@
         "https://www.instagram.com/p/DUaqLfpFR4t/"
       ],
       "distance_mi": 3.62,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1678,9 +1678,9 @@
         "https://www.instagram.com/reel/DVuL5-PDyZ5/"
       ],
       "distance_mi": 3.71,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1697,10 +1697,10 @@
         "https://www.instagram.com/reel/DF3XYHFP8pe/"
       ],
       "distance_mi": 3.78,
-      "eligibility_tier": "No evidence",
-      "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
-      "eligibility_source": ""
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining at 5 Beekman St, New York, NY 10038, 1x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     },
     {
       "name": "Temple Court",
@@ -1716,9 +1716,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": 3.79,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1735,9 +1735,9 @@
         "https://www.instagram.com/reel/DCE-WXhJfS8/"
       ],
       "distance_mi": 3.87,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1754,9 +1754,9 @@
         "https://www.instagram.com/p/DSgEdY-EYLw/"
       ],
       "distance_mi": 3.88,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1774,9 +1774,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": 4.06,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1793,9 +1793,9 @@
         "https://www.instagram.com/reel/DKu_vAYyuS5/"
       ],
       "distance_mi": 4.08,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1813,9 +1813,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": 4.13,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1832,10 +1832,10 @@
         "https://www.instagram.com/reel/DDVwvU1sGoF/"
       ],
       "distance_mi": 4.27,
-      "eligibility_tier": "High-likelihood maybe",
-      "eligibility_program": "Rewards Network \u2192 Bilt/Rakuten indirect",
-      "eligibility_note": "Chain in Rewards Network in other states; no Brooklyn page, historically cash-only \u2014 doubtful.",
-      "eligibility_source": "https://www.aadvantagedining.com/merchants/179717"
+      "eligibility_tier": "",
+      "eligibility_program": "",
+      "eligibility_note": "",
+      "eligibility_source": ""
     },
     {
       "name": "Harriet's",
@@ -1851,9 +1851,9 @@
         "https://www.instagram.com/reel/DHjDIm4uSIE/"
       ],
       "distance_mi": 4.3,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1870,9 +1870,9 @@
         "https://www.instagram.com/reel/DP4uBGDAeJ1/"
       ],
       "distance_mi": 4.38,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1889,9 +1889,9 @@
         "https://www.instagram.com/reel/DJKrhclyv-M/"
       ],
       "distance_mi": 4.51,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1908,9 +1908,9 @@
         "https://www.instagram.com/reel/DLiTEeKSa0L/"
       ],
       "distance_mi": 4.79,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1927,9 +1927,9 @@
         "https://www.instagram.com/reel/DHjDIm4uSIE/"
       ],
       "distance_mi": 5.08,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1946,9 +1946,9 @@
         "https://www.instagram.com/reel/CSXvJY7jJij/"
       ],
       "distance_mi": 5.17,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1965,9 +1965,9 @@
         "https://www.instagram.com/reel/DCE-WXhJfS8/"
       ],
       "distance_mi": 5.29,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -1984,9 +1984,9 @@
         "https://www.instagram.com/reel/DHjDIm4uSIE/"
       ],
       "distance_mi": 5.49,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2003,9 +2003,9 @@
         "https://www.instagram.com/reel/DVeqodWD25Y/"
       ],
       "distance_mi": 5.5,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2022,9 +2022,9 @@
         "https://www.instagram.com/p/DR4UwaBDBaS/"
       ],
       "distance_mi": 5.54,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2041,9 +2041,9 @@
         "https://www.instagram.com/reel/DCE-WXhJfS8/"
       ],
       "distance_mi": 5.83,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2062,9 +2062,9 @@
         "https://www.instagram.com/reel/DVuL5-PDyZ5/"
       ],
       "distance_mi": 6.06,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2081,9 +2081,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": 9.29,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2100,9 +2100,9 @@
         "https://www.instagram.com/reel/DBG72A-PyDL/"
       ],
       "distance_mi": 9.66,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2119,9 +2119,9 @@
         "https://www.instagram.com/reel/DK78WDJJjwV/"
       ],
       "distance_mi": 10.48,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2138,9 +2138,9 @@
         "https://www.instagram.com/reel/DSausATCUzX/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2157,9 +2157,9 @@
         "https://www.instagram.com/p/DPuTBRxEfI_/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2176,9 +2176,9 @@
         "https://www.instagram.com/reel/CmkSxK1NuWB/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2195,9 +2195,9 @@
         "https://www.instagram.com/reel/DOqqOAMjQ2E/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2214,9 +2214,9 @@
         "https://www.instagram.com/reel/DK18aXgM-m6/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2233,9 +2233,9 @@
         "https://www.instagram.com/reel/DLiTEeKSa0L/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2252,9 +2252,9 @@
         "https://www.instagram.com/p/DR26wTwAHx_/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2271,9 +2271,9 @@
         "https://www.instagram.com/p/DR26wTwAHx_/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2290,9 +2290,9 @@
         "https://www.instagram.com/reel/DF3XYHFP8pe/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2310,9 +2310,9 @@
         "https://www.instagram.com/reel/DF3XYHFP8pe/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2329,9 +2329,9 @@
         "https://www.instagram.com/reel/DF3XYHFP8pe/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2348,9 +2348,9 @@
         "https://www.instagram.com/reel/DF3XYHFP8pe/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2367,9 +2367,9 @@
         "https://www.instagram.com/reel/DF3XYHFP8pe/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2386,9 +2386,9 @@
         "https://www.instagram.com/reel/DF3XYHFP8pe/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2405,9 +2405,9 @@
         "https://www.instagram.com/reel/DDVwvU1sGoF/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2424,9 +2424,9 @@
         "https://www.instagram.com/reel/DDVwvU1sGoF/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2443,9 +2443,9 @@
         "https://www.instagram.com/reel/DDVwvU1sGoF/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2462,9 +2462,9 @@
         "https://www.instagram.com/reel/DDVwvU1sGoF/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2481,9 +2481,9 @@
         "https://www.instagram.com/reel/DDVwvU1sGoF/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2500,9 +2500,9 @@
         "https://www.instagram.com/reel/DDVwvU1sGoF/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2519,9 +2519,9 @@
         "https://www.instagram.com/p/DSagieTkRz9/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2538,9 +2538,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2557,9 +2557,9 @@
         "https://www.instagram.com/reel/DKFwWNoySuV/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2576,9 +2576,9 @@
         "https://www.instagram.com/reel/DHjDIm4uSIE/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2595,9 +2595,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2614,9 +2614,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2633,9 +2633,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2652,9 +2652,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2671,9 +2671,9 @@
         "https://www.instagram.com/reel/DFvNgG0OC6t/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2690,9 +2690,9 @@
         "https://www.instagram.com/p/DZ7RloKFe4t/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2709,9 +2709,9 @@
         "https://www.instagram.com/p/DZ7RloKFe4t/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2728,9 +2728,9 @@
         "https://www.instagram.com/p/DZ7RloKFe4t/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2747,9 +2747,9 @@
         "https://www.instagram.com/p/DZ7RloKFe4t/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2766,9 +2766,9 @@
         "https://www.instagram.com/p/DUaqLfpFR4t/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2785,9 +2785,9 @@
         "https://www.instagram.com/p/DUaqLfpFR4t/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2804,9 +2804,9 @@
         "https://www.instagram.com/reel/DCE-WXhJfS8/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2823,9 +2823,9 @@
         "https://www.instagram.com/reel/DKA0d1LvS0E/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2842,9 +2842,9 @@
         "https://www.instagram.com/reel/DHtFzoVOP4u/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2861,9 +2861,9 @@
         "https://www.instagram.com/reel/DJmsX-8OmNm/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2880,9 +2880,9 @@
         "https://www.instagram.com/reel/DJmsX-8OmNm/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2899,9 +2899,9 @@
         "https://www.instagram.com/reel/DVeqodWD25Y/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2918,9 +2918,9 @@
         "https://www.instagram.com/p/DWERq-ekayN/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2937,9 +2937,9 @@
         "https://www.instagram.com/p/DWERq-ekayN/"
       ],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
+      "eligibility_tier": "",
       "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
+      "eligibility_note": "",
       "eligibility_source": ""
     },
     {
@@ -2954,10 +2954,10 @@
       "note": "Bar/restaurant from the Nov 13 collection fetch \u2014 exact location not in caption, listed without a pin.",
       "ig_urls": [],
       "distance_mi": null,
-      "eligibility_tier": "No evidence",
-      "eligibility_program": "",
-      "eligibility_note": "No public Bilt/Rakuten/Reddit evidence found. Lists are app-only \u2014 check in app.",
-      "eligibility_source": ""
+      "eligibility_tier": "Verified",
+      "eligibility_program": "Bilt",
+      "eligibility_note": "Listed in Bilt Neighborhood Dining as \u201cDeux Luxe NYC\u201d at 384 Broome St, New York, NY 10013, 3x points every day. Checked in Bilt's merchant search on Dec 5, 2026.",
+      "eligibility_source": "https://www.bilt.com/rewards/dining"
     }
   ]
 }
