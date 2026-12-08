@@ -26,12 +26,13 @@ h1,h2,h3{font-family: Georgia, "Times New Roman", serif; line-height:1.15; margi
 .lede{max-width:720px;color:var(--muted);font-size:1.02rem;margin-top:8px}
 h1{font-size:2rem; letter-spacing:-.02em}
 .meta{font-size:.88rem;color:var(--muted);margin-top:6px}
-.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:18px 0}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 14px 12px}
 .stat b{display:block;font-size:1.55rem;line-height:1;font-family:Georgia,serif}
 .stat span{font-size:.82rem;color:var(--muted)}
-.spotlight{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:16px}
-.spotlight h2{font-size:1.15rem;margin-bottom:6px}
+.spotlight{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 16px;margin:12px 0}
+.spotlight summary{cursor:pointer;font-weight:700;list-style-position:inside;min-height:28px}
+.spot-title{font-family:Georgia,serif;font-size:1.08rem}
+.spot-sub{font-family:inherit;font-weight:400;color:var(--muted);font-size:.9rem}
 .spot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
 .spot{border:1px solid var(--line);border-radius:10px;padding:10px 12px;text-align:left;background:var(--surface);cursor:pointer;font:inherit;color:inherit;width:100%}
 .spot:hover{border-color:var(--accent)}
@@ -39,69 +40,104 @@ h1{font-size:2rem; letter-spacing:-.02em}
 .spot small{color:var(--muted)}
 .badge{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.02em;padding:3px 8px;border-radius:999px;white-space:nowrap}
 .b-verified{background:var(--green-bg);color:var(--green);border:1px solid var(--green)}
-.controls{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px;position:sticky;top:8px;z-index:1200}
+.top{margin-bottom:14px}
+.controls{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
 .controls label{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);display:block;margin-bottom:6px}
-.row{display:flex;flex-wrap:wrap;gap:10px}
-.field{flex:1 1 160px}
-input[type=search],select{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:.95rem;min-height:44px}
+.search-row{display:flex;gap:10px;align-items:flex-end}
+.field{flex:1 1 160px;min-width:0}
+.field-q{flex:1 1 auto}
+.more-filters{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.filter-toggle{display:none;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-weight:600;cursor:pointer;white-space:nowrap}
+.filter-toggle[aria-expanded=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filter-count[hidden]{display:none}
+.filter-count{display:inline-block;margin-left:6px;background:var(--accent);color:var(--bg);border-radius:999px;padding:0 7px;font-size:.78rem}
+/* 16px+ font stops iOS Safari from zooming in when a field is focused */
+input[type=search],select{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:16px;min-height:44px;-webkit-appearance:none;appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:28px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:9px 13px;border-radius:999px;cursor:pointer;font-size:.9rem;min-height:40px}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:9px 13px;border-radius:999px;cursor:pointer;font-size:.9rem;min-height:40px;white-space:nowrap;flex:0 0 auto}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.countline{margin:12px 2px;font-size:.92rem;color:var(--muted)}
+.countline{margin:0 2px 8px;font-size:.92rem;color:var(--muted)}
 .layout{display:grid;grid-template-columns:1.15fr .85fr;gap:16px;align-items:start}
+.map-col{position:sticky;top:12px}
 #map{height:560px;border-radius:var(--radius);border:1px solid var(--line);z-index:1}
-.list{display:flex;flex-direction:column;gap:8px;max-height:560px;overflow:auto;padding-right:2px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-align:left;cursor:pointer;width:100%;font:inherit;color:inherit}
+.list{display:flex;flex-direction:column;gap:8px;max-height:560px;overflow:auto;padding-right:2px;-webkit-overflow-scrolling:touch}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-align:left;cursor:pointer;width:100%;font:inherit;color:inherit;display:block}
 .card:hover,.card.selected{border-color:var(--accent);outline:1px solid var(--accent)}
 .card-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
 .card h3{font-size:1.02rem;font-family:inherit;font-weight:700}
 .sub{font-size:.86rem;color:var(--muted)}
 .dist{font-weight:700;white-space:nowrap;font-size:.9rem}
-.detail{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-top:16px}
-.detail h2{font-size:1.35rem}
-.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
-.detail-grid div{background:var(--surface2);border-radius:10px;padding:12px}
-.detail-grid h4{margin:0 0 6px;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.btn{display:inline-block;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;font-weight:600;min-height:44px}
+.inline-detail{border:1px solid var(--accent);border-top:0;border-radius:0 0 12px 12px;margin-top:-10px;padding:14px;background:var(--surface)}
+.btn{display:inline-flex;align-items:center;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;font-weight:600;min-height:44px}
+.pd h3{font-size:1.1rem;margin:6px 0 2px}
+.pd .sub{margin:0}
+.pd-box{background:var(--surface2);border-radius:10px;padding:10px;margin-top:10px;font-size:.9rem}
+.pd-box h4{margin:0 0 4px;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.pd-box p{margin:0}
+.pd-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.pd-actions .btn{min-height:40px;padding:8px 12px;font-size:.88rem}
+/* Leaflet popup themed to match the page */
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--surface);color:var(--ink);box-shadow:0 6px 24px rgba(0,0,0,.25)}
+.leaflet-popup-content-wrapper{border-radius:14px}
+.leaflet-popup-content{margin:14px 16px;font:inherit;line-height:1.45;-webkit-overflow-scrolling:touch}
+.leaflet-popup-scrolled{border:0}
+.popup-open .leaflet-control-zoom{display:none}
+.leaflet-container a.btn{color:var(--ink)}
+.leaflet-container a.leaflet-popup-close-button{width:36px;height:36px;font-size:22px;line-height:34px;color:var(--muted)}
 .explain{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-top:16px}
 .explain h2{font-size:1.25rem;margin-bottom:8px}
 .explain ul{margin:8px 0;padding-left:20px}
 .you-pin{background:var(--you);color:#fff;font-weight:800;border:2px solid #fff;border-radius:999px;width:34px;height:34px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.35);font-size:.72rem}
-.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;font-size:.85rem;color:var(--muted);align-items:center}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px;font-size:.82rem;color:var(--muted);align-items:center}
+.legend-hint{margin-left:auto}
 .dot{width:11px;height:11px;border-radius:50%;display:inline-block;vertical-align:-1px;margin-right:5px;border:1px solid rgba(0,0,0,.25)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0 0}
 @media(max-width:860px){
-  .stats{grid-template-columns:repeat(2,1fr)} .stats .stat:last-child{grid-column:span 2}
+  .wrap{padding:12px max(12px,env(safe-area-inset-right)) calc(32px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+  h1{font-size:1.3rem}
+  .lede,.meta-extra{display:none}
+  .meta{font-size:.8rem;margin-top:4px}
+  .top{margin-bottom:10px}
+  .controls{padding:10px}
+  .controls label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .filter-toggle{display:inline-block}
+  .more-filters{display:none;gap:8px}
+  .more-filters.open{display:grid;grid-template-columns:1fr 1fr}
+  .more-filters.open .field:first-child{grid-column:span 2}
+  .chips{flex-wrap:nowrap;overflow-x:auto;margin:10px -10px 0;padding:0 10px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{min-height:38px;padding:7px 12px;font-size:.88rem}
+  .spotlight{margin:10px 0}
   .spot-grid{grid-template-columns:1fr}
-  .layout{grid-template-columns:1fr} #map{height:420px} .list{max-height:none;overflow:visible}
-  .detail-grid{grid-template-columns:1fr}
-  .controls{position:static}
-  h1{font-size:1.65rem}
+  .layout{grid-template-columns:1fr;gap:12px}
+  .map-col{position:static}
+  #map{height:52svh;min-height:300px;max-height:520px}
+  .legend-hint{margin-left:0}
+  .list{max-height:none;overflow:visible}
+  .card{padding:12px}
+  .leaflet-popup-content{margin:12px 14px;font-size:.9rem}
+  .pd-box{padding:8px 10px;font-size:.85rem}
 }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>Your saved NYC spots, checked for Bilt Dining points</h1>
-  <p class="lede">All 155 restaurants, bars and cafés from your NYC Instagram collection — pinned around wherever you are right now, filterable by cuisine and by whether they earn extra points through Bilt Neighborhood Dining.</p>
-  <p class="meta"><span id="locLine">📍 Finding your location… (showing distances from Hell's Kitchen until your browser shares it)</span> · 111 places have a pin, 44 are list-only (Location TBD)</p>
-
-  <div class="stats" aria-label="Summary">
-    <div class="stat"><b>155</b><span>places checked</span></div>
-    <div class="stat"><b>18</b><span>Verified (Bilt) — in Bilt Neighborhood Dining</span></div>
-  </div>
-
-  <section class="spotlight" aria-labelledby="spot-h">
-    <h2 id="spot-h">Earn Bilt points here — nearest first</h2>
-    <p style="margin:0;color:var(--muted)">18 of your places are listed in Bilt Neighborhood Dining, matched by name and location in Bilt's own merchant search. <strong>Tatiana is the closest</strong> — 0.64 mi away at Lincoln Center (1x points); Hutong and Ophelia earn 3x. Tap any card to see its points rate and jump to it on the map.</p>
-    <div class="spot-grid" id="spotGrid"></div>
-  </section>
+  <header class="top">
+    <h1>Your saved NYC spots, checked for Bilt Dining points</h1>
+    <p class="lede">All 155 restaurants, bars and cafés from your NYC Instagram collection — pinned around wherever you are right now, filterable by cuisine and by whether they earn extra points through Bilt Neighborhood Dining.</p>
+    <p class="meta"><span id="locLine">📍 Finding your location… (showing distances from Hell's Kitchen until your browser shares it)</span><span class="meta-extra"> · 111 places have a pin, 44 are list-only (Location TBD)</span></p>
+  </header>
 
   <div class="controls" role="search">
-    <div class="row">
-      <div class="field" style="flex:2 1 220px"><label for="q">Search by name or cuisine</label><input id="q" type="search" placeholder="Try Carbone, Dante, Italian…" /></div>
+    <div class="search-row">
+      <div class="field field-q"><label for="q">Search by name or cuisine</label><input id="q" type="search" placeholder="Try Carbone, Dante, Italian…" enterkeyhint="search" autocomplete="off" /></div>
+      <button class="filter-toggle" id="filterToggle" type="button" aria-expanded="false" aria-controls="moreFilters">Filters<span class="filter-count" id="filterCount" hidden></span></button>
+    </div>
+    <div class="more-filters" id="moreFilters">
       <div class="field"><label for="cuisine">Cuisine / style</label><select id="cuisine"><option value="">All cuisines</option></select></div>
       <div class="field"><label for="tier">Bilt Dining</label><select id="tier"><option value="">All places</option><option value="Verified">Verified (Bilt) only</option></select></div>
-      <div class="field"><label for="dist">Distance from you</label><select id="dist"><option value="999">All distances</option><option value="0.5">Within 0.5 mi</option><option value="1">Within 1 mi</option><option value="2">Within 2 mi</option><option value="5">Within 5 mi</option></select></div>
+      <div class="field"><label for="dist">Distance</label><select id="dist"><option value="999">All distances</option><option value="0.5">Within 0.5 mi</option><option value="1">Within 1 mi</option><option value="2">Within 2 mi</option><option value="5">Within 5 mi</option></select></div>
     </div>
     <div class="chips" id="typeChips" aria-label="Filter by type">
       <button class="chip" data-type="" aria-pressed="true">All types</button>
@@ -109,17 +145,31 @@ input[type=search],select{width:100%;padding:10px 12px;border-radius:10px;border
       <button class="chip" data-type="Bar / Rooftop" aria-pressed="false">🍸 Bars &amp; Rooftops (73)</button>
       <button class="chip" data-type="Café" aria-pressed="false">☕ Cafés (16)</button>
     </div>
-    <div class="legend"><span><span class="dot" style="background:#1a9e57"></span>Verified (Bilt)</span><span><span class="dot" style="background:#c2410c"></span>You</span></div>
   </div>
 
-  <p class="countline" id="countLine" aria-live="polite"></p>
+  <details class="spotlight" id="spotlight">
+    <summary><span class="spot-title">⭐ Earn Bilt points here <span class="spot-sub">— 18 places, nearest first</span></span></summary>
+    <p style="margin:8px 0 0;color:var(--muted)">18 of your places are listed in Bilt Neighborhood Dining, matched by name and location in Bilt's own merchant search. <strong>Tatiana is the closest</strong> — 0.64 mi away at Lincoln Center (1x points); Hutong and Ophelia earn 3x. Tap any card to see it on the map.</p>
+    <div class="spot-grid" id="spotGrid"></div>
+  </details>
 
   <div class="layout">
-    <div id="map" aria-label="Map of saved dining places"></div>
-    <div class="list" id="list"></div>
+    <div class="map-col">
+      <div id="map" aria-label="Map of saved dining places"></div>
+      <div class="legend"><span><span class="dot" style="background:#1a9e57"></span>Verified (Bilt)</span><span><span class="dot" style="background:#7a8794"></span>Other saved place</span><span><span class="dot" style="background:#c2410c"></span>You</span><span class="legend-hint">Tap a pin for details</span></div>
+    </div>
+    <div class="list-col">
+      <p class="countline" id="countLine" aria-live="polite"></p>
+      <div class="list" id="list"></div>
+    </div>
   </div>
 
-  <section class="detail" id="detail" hidden></section>
+
+
+  <div class="stats" aria-label="Summary">
+    <div class="stat"><b>155</b><span>places checked</span></div>
+    <div class="stat"><b>18</b><span>Verified (Bilt) — in Bilt Neighborhood Dining</span></div>
+  </div>
 
   <section class="explain">
     <h2>How to read this</h2>
@@ -165,6 +215,8 @@ if(hasLeaflet){
     const youIcon = L.divIcon({className:'', html:'<div class="you-pin">YOU</div>', iconSize:[34,34], iconAnchor:[17,17]});
     youMarker = L.marker([USER.lat,USER.lon],{icon:youIcon}).addTo(map).bindPopup('<b>You</b><br>'+escapeHtml(USER.label));
     layer = L.layerGroup().addTo(map);
+    map.on('popupopen',()=>map.getContainer().classList.add('popup-open'));
+    map.on('popupclose',()=>map.getContainer().classList.remove('popup-open'));
   }catch(e){ map=null; }
 }
 if(!map){ document.getElementById('map').innerHTML='<div style="padding:20px;color:var(--muted)">Map tiles could not load here — the list below still has every place, sorted nearest first. Open the published page to see the pins.</div>'; }
@@ -180,7 +232,7 @@ const flagged = places.filter(isBilt);
 document.getElementById('spotGrid').innerHTML = flagged.map(p=>
   '<button class="spot" data-name="'+escapeHtml(p.name)+'">'+biltBadge(p)+'<b style="margin-top:6px">'+escapeHtml(p.name)+'</b><small>'+escapeHtml(p.cuisine||'')+(p.neighborhood?' · '+escapeHtml(p.neighborhood):'')+' · '+(p.distance_mi!=null?p.distance_mi.toFixed(2)+' mi':'Location TBD')+'</small></button>'
 ).join('');
-document.querySelectorAll('.spot').forEach(b=>b.addEventListener('click',()=>{ const p=places.find(x=>x.name===b.dataset.name); if(p) selectPlace(p,true); }));
+document.querySelectorAll('.spot').forEach(b=>b.addEventListener('click',()=>{ const p=places.find(x=>x.name===b.dataset.name); if(p) selectPlace(p, null); }));
 }
 renderSpotlight();
 
@@ -193,15 +245,38 @@ function matches(p){
   if(state.q){ const q=state.q.toLowerCase(); const hay=(p.name+' '+p.cuisine+' '+p.neighborhood+' '+p.type).toLowerCase(); if(!hay.includes(q)) return false; }
   return true;
 }
+const isTouch = window.matchMedia('(pointer:coarse)').matches;
+function distText(p){ return p.distance_mi!=null ? p.distance_mi.toFixed(2)+' mi' : 'Location TBD'; }
+// Full place details, used in the map popup (and inline in the list for places with no pin).
+function detailHtml(p){
+  const ig = (p.ig_urls||[]).map((u,i)=>'<a class="btn" href="'+escapeHtml(u)+'" target="_blank" rel="noopener">Instagram'+(p.ig_urls.length>1?' '+(i+1):'')+' ↗</a>').join('');
+  const mapsUrl = p.address ? 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name+' '+p.address) : '';
+  const src = p.eligibility_source ? '<p style="margin-top:6px"><a href="'+escapeHtml(p.eligibility_source)+'" target="_blank" rel="noopener">Eligibility source ↗</a></p>' : '';
+  return '<div class="pd">'+biltBadge(p)
+    +'<h3>'+escapeHtml(p.name)+'</h3>'
+    +'<p class="sub">'+escapeHtml(p.type||'')+(p.cuisine?' · '+escapeHtml(p.cuisine):'')+(p.neighborhood?' · '+escapeHtml(p.neighborhood):'')+' · '+distText(p)+(p.distance_mi!=null?' away':'')+'</p>'
+    +'<div class="pd-box"><h4>Address &amp; note</h4><p>'+escapeHtml(p.address||'Address not in dataset — Location TBD')+'</p>'+(p.note?'<p style="margin-top:6px;color:var(--muted)">'+escapeHtml(p.note)+'</p>':'')+'</div>'
+    +(isBilt(p)?'<div class="pd-box"><h4>Bilt Dining</h4><p>'+escapeHtml(p.eligibility_note||'')+'</p>'+src+'</div>':'')
+    +((ig||mapsUrl)?'<div class="pd-actions">'+ig+(mapsUrl?'<a class="btn" href="'+mapsUrl+'" target="_blank" rel="noopener">Open in Maps ↗</a>':'')+'</div>':'')
+    +'</div>';
+}
+function popupOpts(){ const mh = document.getElementById('map').clientHeight; return {maxWidth: Math.min(320, window.innerWidth-60), minWidth: Math.min(240, window.innerWidth-80), maxHeight: Math.max(180, mh-70), autoPanPaddingTopLeft:[10,10], autoPanPaddingBottomRight:[10,10]}; }
+function highlightCard(name){
+  state.selected = name;
+  document.querySelectorAll('#list .card').forEach(c=>c.classList.toggle('selected', c.dataset.name===name));
+}
 function render(){
+  if(typeof updateFilterCount==='function') updateFilterCount();
   const filtered = places.filter(matches);
   document.getElementById('countLine').textContent = 'Showing '+filtered.length+' of 155 places · sorted nearest first'+(state.tier? ' · Verified (Bilt) only' : '');
   if(layer) layer.clearLayers(); markers={};
   filtered.forEach(p=>{
     if(layer && p.lat!=null && p.lon!=null){
-      const m = L.circleMarker([p.lat,p.lon],{radius: isBilt(p)?10:7, color:'#fff', weight:2, fillColor:isBilt(p)?'#1a9e57':'#7a8794', fillOpacity:.95});
-      m.bindPopup('<b>'+escapeHtml(p.name)+'</b><br>'+escapeHtml(p.cuisine||'')+' · '+(p.distance_mi!=null?p.distance_mi.toFixed(2)+' mi':'')+(isBilt(p)?'<br><small>✓ Verified (Bilt)</small>':''));
-      m.on('click',()=>selectPlace(p,false));
+      const r = isBilt(p) ? (isTouch?12:10) : (isTouch?9:7);
+      const m = L.circleMarker([p.lat,p.lon],{radius:r, color:'#fff', weight:2, fillColor:isBilt(p)?'#1a9e57':'#7a8794', fillOpacity:.95});
+      // Tapping a pin shows the details right on the map — no jump to the list.
+      m.bindPopup(()=>detailHtml(p), popupOpts());
+      m.on('popupopen',()=>highlightCard(p.name));
       markers[p.name]=m; layer.addLayer(m);
     }
   });
@@ -214,21 +289,37 @@ function render(){
     +((isBilt(p)||p.lat==null)?'<span style="display:block;margin-top:8px">'+biltBadge(p)+(p.lat==null?' <span class="sub">'+(isBilt(p)?'· ':'')+'Location TBD — no pin</span>':'')+'</span>':'')
     +'</button>'
   ).join('');
-  list.querySelectorAll('.card').forEach(c=>c.addEventListener('click',()=>{ const p=places.find(x=>x.name===c.dataset.name); if(p) selectPlace(p,true); }));
+  list.querySelectorAll('.card').forEach(c=>c.addEventListener('click',()=>{ const p=places.find(x=>x.name===c.dataset.name); if(p) selectPlace(p, c); }));
 }
-function selectPlace(p, pan){
-  state.selected=p.name;
-  const d=document.getElementById('detail'); d.hidden=false;
-  const ig = (p.ig_urls||[]).map((u,i)=>'<a class="btn" href="'+u+'" target="_blank" rel="noopener">Instagram post'+(p.ig_urls.length>1?' '+(i+1):'')+' ↗</a>').join(' ');
-  const src = p.eligibility_source ? '<p style="margin:8px 0 0"><a href="'+p.eligibility_source+'" target="_blank" rel="noopener">Eligibility source ↗</a></p>' : '';
-  const mapsUrl = p.address ? 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name+' '+p.address) : '';
-  d.innerHTML = '<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><div>'+biltBadge(p)+'<h2 style="margin-top:8px">'+escapeHtml(p.name)+'</h2><p class="sub">'+escapeHtml(p.type)+' · '+escapeHtml(p.cuisine||'')+(p.neighborhood?' · '+escapeHtml(p.neighborhood):'')+' · '+(p.distance_mi!=null?p.distance_mi.toFixed(2)+' mi from you':'Location TBD')+'</p></div></div>'
-    +'<div class="detail-grid"'+(isBilt(p)?'':' style="grid-template-columns:1fr"')+'><div><h4>Address &amp; note</h4><p style="margin:0">'+escapeHtml(p.address||'Address not in dataset — Location TBD')+'</p><p style="margin:8px 0 0;color:var(--muted)">'+escapeHtml(p.note||'')+'</p></div>'
-    +(isBilt(p)?'<div><h4>Bilt Dining</h4><p style="margin:0">'+escapeHtml(p.eligibility_note||'')+'</p>'+src+'</div>':'')+'</div>'
-    +'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">'+ig+(mapsUrl?' <a class="btn" href="'+mapsUrl+'" target="_blank" rel="noopener">Open in Maps ↗</a>':'')+'</div>';
-  render();
-  if(pan && map && p.lat!=null){ map.setView([p.lat,p.lon],15); if(markers[p.name]) markers[p.name].openPopup(); }
-  d.scrollIntoView({behavior:'smooth', block:'nearest'});
+// From the list or the Bilt spotlight: show the place's popup on the map (or inline if it has no pin).
+function selectPlace(p, cardEl){
+  document.querySelectorAll('.inline-detail').forEach(el=>el.remove());
+  const m = markers[p.name];
+  if(map && m){
+    highlightCard(p.name);
+    map.setView([p.lat,p.lon], Math.max(map.getZoom(),15), {animate:false});
+    m.openPopup();
+    // Bring the map (now showing this place's popup) into view.
+    const mapEl = document.getElementById('map');
+    const r = mapEl.getBoundingClientRect();
+    if(r.top < 0 || r.bottom > window.innerHeight) requestAnimationFrame(()=>mapEl.scrollIntoView({behavior:'smooth', block:'start'}));
+    return;
+  }
+  // No pin (Location TBD, or filtered off the map): expand details under the card.
+  if(map) map.closePopup();
+  highlightCard(p.name);
+  let card = cardEl || document.querySelector('#list .card[data-name="'+CSS.escape(p.name)+'"]');
+  const box = document.createElement('div'); box.className='inline-detail'; box.innerHTML = detailHtml(p);
+  if(card){ card.after(box); }
+  else { document.getElementById('spotGrid').querySelector('.spot[data-name="'+CSS.escape(p.name)+'"]')?.after(box); }
+  box.scrollIntoView({behavior:'smooth', block:'nearest'});
+}
+// Mobile "Filters" toggle + badge showing how many dropdown filters are active.
+const moreFilters = document.getElementById('moreFilters'), filterToggle = document.getElementById('filterToggle');
+filterToggle.addEventListener('click',()=>{ const open = !moreFilters.classList.contains('open'); moreFilters.classList.toggle('open', open); filterToggle.setAttribute('aria-expanded', open); });
+var updateFilterCount = function(){
+  const n = (state.cuisine?1:0)+(state.tier?1:0)+(state.dist<900?1:0);
+  const b = document.getElementById('filterCount'); b.hidden = !n; b.textContent = n;
 }
 document.getElementById('q').addEventListener('input',e=>{state.q=e.target.value.trim(); render();});
 sel.addEventListener('change',e=>{state.cuisine=e.target.value; render();});
@@ -251,7 +342,6 @@ function applyUserLocation(lat, lon){
   }
   renderSpotlight();
   render();
-  if(state.selected){ const p=places.find(x=>x.name===state.selected); if(p) selectPlace(p,false); }
   const asOf = new Date().toLocaleString([], {weekday:'short', month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
   setLocLine('📍 You — your current location (as of '+asOf+') · Distances are from where you are now');
 }
